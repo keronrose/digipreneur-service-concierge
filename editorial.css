@@ -1,0 +1,125 @@
+
+
+#kr-quote{--ink:#111;--paper:#f4f2ed;--gray:#575757;--line:#11111130;max-width:1160px;width:92%;margin:44px auto 78px;color:#111;font:400 16px/1.55 Inter,Arial,sans-serif;text-align:left;letter-spacing:normal;isolation:isolate}
+#kr-quote :is(#desk,.strip,.endnote,.edition,#kr-alert),#kr-quote #desk *{box-sizing:border-box}
+#kr-quote :is(#desk,.strip,.endnote,.edition){background:white;color:#111}
+#kr-quote :is(button,select,input,summary,a):focus-visible{outline:3px solid currentColor;outline-offset:3px}
+#kr-quote :is(#desk,.strip,.endnote,.edition) :is(button,select,input,a){all:revert;box-sizing:border-box;font:inherit;color:inherit;letter-spacing:normal;cursor:pointer;text-align:left}
+#kr-quote #desk button{margin:0;padding:0;display:inline-flex;align-items:center;justify-content:space-between;border:0;border-radius:0;background:none;white-space:normal;height:auto;box-shadow:none;text-transform:none;transition:background .16s,color .16s}
+#kr-quote #desk button:before,#kr-quote #desk button:after{display:none}
+#kr-quote :is(.strip,.endnote,.krrow,.actions,.chip,.krnav){display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;float:none;margin:0;width:auto}
+#kr-quote :is(.krrow,.krnav):before,#kr-quote :is(.krrow,.krnav):after{display:none}
+#kr-quote :is(.strip,.endnote){padding:16px 24px;border:1px solid var(--line);font-size:14px}
+#kr-quote .strip label{color:#575757;display:flex;align-items:center;margin:0;gap:12px;text-transform:none;letter-spacing:0;font:500 13px Inter,Arial}
+#kr-quote .strip select#kr-unit{background:white;border:1px solid #111;color:#111;padding:8px 12px;font-weight:600;min-width:80px;border-radius:0}
+#kr-quote :is(.strip>span,.tag,small,.knum,.counter){font:600 12px/1.5 Inter,Arial;letter-spacing:.14em;text-transform:uppercase}
+#kr-quote :is(#desk,.edition) :is(h1,h2,h3,p,strong,article,aside,form){padding:0;margin:0;color:inherit;letter-spacing:normal;text-transform:none;float:none;width:auto;background:none;text-shadow:none;box-shadow:none}
+#kr-quote :is(#desk,.edition) h1{font:700 clamp(38px,4vw,62px)/1 'Roboto Condensed',Arial,sans-serif;text-transform:uppercase;letter-spacing:-.03em;margin:14px 0 18px;text-wrap:balance}
+#kr-quote #desk h2{font:700 29px/1.1 'Roboto Condensed',Arial;margin:34px 0 10px}
+#kr-quote #desk p{font:400 15px/1.55 Inter,Arial,sans-serif;color:#575757;overflow-wrap:anywhere;margin:6px 0}
+#kr-quote #desk strong{font:600 19px/1.28 Inter,Arial;letter-spacing:-.035em;display:block}
+#kr-quote #desk{border-inline:1px solid var(--line);min-height:320px}
+#kr-quote .opening{display:grid;grid-template-columns:42% 58%}
+#kr-quote .cover,#kr-quote .edition{background:#111;color:white;padding:clamp(30px,4vw,56px);display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:38px}
+#kr-quote #desk .cover h1{font-size:clamp(56px,5.4vw,84px);line-height:.96;letter-spacing:-.04em;margin:0 0 24px}
+#kr-quote #desk .cover p{color:#f4f2ed;font-size:17px;max-width:35ch}
+#kr-quote #desk .cover .foot{font-size:13px;border-top:1px solid #ffffff60;padding-top:18px;margin:0}
+#kr-quote .routes{padding:22px clamp(24px,3vw,44px)}
+#kr-quote #desk .routes h2{font-size:clamp(28px,2.6vw,38px);margin:15px 0 24px;letter-spacing:-.03em}
+#kr-quote #desk button.path,#kr-quote #desk button.option{display:grid;width:100%;grid-template-columns:30px 1fr 28px;gap:14px;align-items:center;border-top:1px solid var(--line);padding:24px 8px;position:relative}
+#kr-quote #desk .path p,#kr-quote #desk .option p{margin:5px 0 0;font-size:14px}
+#kr-quote .knum{color:#575757;align-self:start;padding-top:4px}
+#kr-quote .go{font:400 25px Arial;justify-self:end;transition:transform .15s}
+#kr-quote #desk button:is(.option,.path):hover{background:#f4f2ed;color:#111}
+#kr-quote #desk .path:hover .go{transform:translateX(4px)}
+#kr-quote #desk button.option{grid-template-columns:1fr 30px;padding:22px 16px}
+#kr-quote #desk .option i{font:24px/1 Arial;text-align:center}
+#kr-quote #desk button.option.on,#kr-quote #desk button.cta{background:#111;color:#fff}
+#kr-quote #desk button.option.on p{color:#f4f2ed}
+#kr-quote #desk .krnav{padding:16px 28px;font-size:14px;background:#f4f2ed}
+#kr-quote progress{display:block;width:100%;height:3px;appearance:none;border:none;margin:0;accent-color:#111}
+#kr-quote progress::-webkit-progress-value{background:#111}#kr-quote progress::-webkit-progress-bar{background:#1112}
+#kr-quote .layout{display:grid;grid-template-columns:minmax(0,1fr) 30%;align-items:start;gap:5%;padding:clamp(24px,4vw,56px)}
+#kr-quote .single,#kr-quote .guide{display:block;max-width:860px;margin:auto;padding:clamp(24px,4vw,56px)}
+#kr-quote #desk aside{background:#f4f2ed;padding:26px;position:sticky;top:135px;max-height:65vh;overflow:auto}
+#kr-quote .chip{font:500 14px/1.35 Inter,Arial;flex-wrap:nowrap;border-top:1px solid var(--line);padding-top:14px;margin-top:14px}
+#kr-quote #desk .remove{font-size:22px}#kr-quote #desk .lead{font-size:17px;margin-bottom:28px}
+#kr-quote #desk label{display:block;font:600 16px/1.45 Inter,Arial;margin:24px 0;text-transform:none;color:#111;letter-spacing:0}
+#kr-quote #desk :is(input,select){display:block;width:100%;padding:15px;border:1px solid #575757;background:white;font:400 16px/1.5 Inter,Arial;margin-top:9px;border-radius:0;cursor:auto}
+#kr-quote #desk input[hidden]{display:none}#kr-quote #desk .actions{justify-content:flex-start;margin:28px 0 0}
+#kr-quote #desk :is(.cta,.outline){padding:16px 24px;border:1px solid #111;font:600 15px/1.3 Inter,Arial;gap:34px;text-decoration:none;display:inline-flex}
+#kr-quote #desk .outline:hover{background:#f4f2ed}#kr-quote #desk button.cta:hover{background:#575757}
+#kr-quote #desk article{padding:22px 0;border-top:1px solid var(--line)}#kr-quote #desk article p{margin-top:10px}
+#kr-quote #desk .krrow b{font:600 18px/1.5 Inter,Arial;white-space:nowrap}#kr-quote .total:not(:empty){background:#f4f2ed;padding:20px;margin-bottom:24px}
+#kr-quote details{margin:22px 0;border-block:1px solid var(--line);padding:16px 0}#kr-quote summary{cursor:pointer;font-weight:600}
+#kr-quote #kr-alert:not(:empty){background:#f4f2ed;color:#111;padding:20px;border-left:5px solid #111}
+#kr-quote :focus-visible{outline:2px solid currentColor!important;outline-offset:3px}#kr-quote #desk[aria-busy=true]{opacity:.6}
+#kr-quote .edition{gap:0;margin-bottom:32px}#kr-quote .edition p{max-width:60ch}
+@media(max-width:860px){#kr-quote{margin:22px auto 45px;width:94%}#kr-quote :is(.opening,.layout){display:block}#kr-quote .cover{gap:22px;padding:30px 24px}#kr-quote #desk .cover h1{font-size:clamp(43px,9.6vw,65px);margin-bottom:16px}#kr-quote .cover br{display:none}#kr-quote #desk .cover p{font-size:15px}#kr-quote #desk aside{position:static;margin-top:26px}#kr-quote .strip,#kr-quote .endnote{padding:14px 16px;gap:6px}#kr-quote .strip label{font-size:0;gap:0}#kr-quote .strip select#kr-unit{font-size:14px}#kr-quote #desk button.path{grid-template-columns:21px 1fr 22px;gap:10px;padding:20px 0}#kr-quote #desk strong{font-size:17px}#kr-quote .routes{padding:14px 19px}#kr-quote #desk .krnav{padding:14px 16px}#kr-quote #desk .actions>*{width:100%;justify-content:center}#kr-quote .layout{padding:23px 18px}#kr-quote #desk .krrow{gap:6px}#kr-quote #desk button.option{padding:18px 10px;gap:6px}}
+#kr-quote .strip select#kr-unit{font:600 14px/1.4 Inter,Arial,sans-serif;min-height:38px;color:#111;background:#fff;padding:8px 12px;border:1px solid #111}#kr-quote #desk .krrow b{color:#111}#kr-quote #desk button:focus-visible{outline:2px solid #111!important}#kr-quote #desk button.on:focus-visible{outline-color:#111!important}
+#kr-quote .edition{background:#111;color:#fff}#kr-quote .amelia-v2-booking{filter:grayscale(1);margin:0 auto}#kr-quote .amelia-v2-booking .am-fs__wrapper{box-shadow:none!important;border:1px solid #1113;border-radius:0!important;margin:24px auto!important}#kr-quote .amelia-v2-booking .am-fs__wrapper,#kr-quote .amelia-v2-booking .am-fs__wrapper *{--am-c-advsc-bgr-op10:rgba(17,17,17, 0.1)!important;--am-c-btn-first:#111!important;--am-c-btn-first-op20:rgba(17,17,17, 0.1)!important;--am-c-btn-first-op30:rgba(17,17,17, 0.3)!important;--am-c-btn-first-op80:rgba(17,17,17, 0.8)!important;--am-c-btn-prim:#111!important;--am-c-btn-sec:#111!important;--am-c-cal-disabled:rgba(17,17,17, 0.05)!important;--am-c-cal-disabled-op10:rgba(17,17,17, 0.1)!important;--am-c-cal-disabled-op60:rgba(17,17,17, 0.4)!important;--am-c-cal-disabled-text:#575757!important;--am-c-cal-high:#111!important;--am-c-cal-high-op10:rgba(17,17,17, 0.1)!important;--am-c-cal-high-op20:rgba(17,17,17, 0.2)!important;--am-c-cal-high-op30:rgba(17,17,17, 0.3)!important;--am-c-cal-high-op60:rgba(17,17,17, 0.6)!important;--am-c-cal-high-op80:rgba(17,17,17, 0.8)!important;--am-c-cal-high-text:#111!important;--am-c-cal-init:#111!important;--am-c-cal-init-op10:rgba(17,17,17, 0.1)!important;--am-c-cal-init-op20:rgba(17,17,17, 0.2)!important;--am-c-cal-init-op30:rgba(17,17,17, 0.3)!important;--am-c-cal-init-op60:rgba(17,17,17, 0.6)!important;--am-c-cal-init-text:#111!important;--am-c-cal-low:#111!important;--am-c-cal-low-op10:rgba(17,17,17, 0.1)!important;--am-c-cal-low-op20:rgba(17,17,17, 0.2)!important;--am-c-cal-low-op30:rgba(17,17,17, 0.3)!important;--am-c-cal-low-op60:rgba(17,17,17, 0.6)!important;--am-c-cal-low-op80:rgba(17,17,17, 0.8)!important;--am-c-cal-low-text:#111!important;--am-c-cal-selected:#111!important;--am-c-cal-selected-op80:rgba(17,17,17, 0.8)!important;--am-c-cal-waiting:rgba(17,17,17, 0.04)!important;--am-c-cal-waiting-op40:rgba(17,17,17, 0.4)!important;--am-c-cal-waiting-text:#111!important;--am-c-drop-text:#111!important;--am-c-error:#111!important;--am-c-inp-border:#575757!important;--am-c-inp-placeholder:#575757!important;--am-c-inp-text:#111!important;--am-c-main-heading-text:#111!important;--am-c-main-heading-text-op15:rgba(17,17,17, 0.15)!important;--am-c-main-text:#111!important;--am-c-main-text-op15:rgba(17,17,17, 0.15)!important;--am-c-primary:#111!important;--am-c-sb-bgr:#111!important;--am-c-scroll-op10:rgba(17,17,17, 0.1)!important;--am-c-scroll-op30:rgba(17,17,17, 0.3)!important;--am-c-select-border:#575757!important;--am-c-select-placeholder:#575757!important;--am-c-select-shadow:rgba(17,17,17, 0.05)!important;--am-c-select-text:#111!important;--am-c-select-text-op03:rgba(17,17,17, 0.03)!important;--am-c-select-text-op06:rgba(17,17,17, 0.06)!important;--am-c-select-text-op40:rgba(17,17,17, 0.4)!important;--am-c-select-text-op50:rgba(17,17,17, 0.5)!important;--am-c-select-text-op60:rgba(17,17,17, 0.6)!important;--am-c-skeleton-op20:rgba(17,17,17, 0.2)!important;--am-c-skeleton-op60:rgba(17,17,17, 0.6)!important;--am-c-success:#111!important;--am-c-success-op20:rgba(17,17,17, 0.2)!important;--am-c-warning:#111!important;--am-font-family:Inter,Arial,sans-serif!important}
+#kr-quote #krq-subtotal:not(:empty){margin-top:20px;padding-top:16px;border-top:1px solid currentColor;font-size:14px;line-height:1.55;overflow-wrap:anywhere}
+#kr-quote #krq-subtotal strong{display:block;font-size:clamp(19px,1.55vw,26px);line-height:1.25;letter-spacing:-.035em;margin-bottom:8px;font-variant-numeric:tabular-nums}
+#kr-quote #desk :focus-visible{outline:3px solid currentColor;outline-offset:4px}
+#kr-quote #desk .krq-opt{display:flex;align-items:flex-start;gap:12px;font:400 14px/1.55 Inter,Arial,sans-serif}
+#kr-quote #desk .krq-opt input{appearance:auto;flex:0 0 20px;width:20px;height:20px;padding:0;margin:0;accent-color:#222}
+#kr-quote #desk .krq-recipient:not(:empty){font-size:15px;margin:14px 0 12px;overflow-wrap:anywhere}
+#kr-quote #desk .single article{break-inside:avoid;padding:24px 0}
+#kr-quote #desk .single .total:not(:empty){background:#191918;color:#fff;padding:clamp(20px,4vw,38px);margin-top:16px}
+#kr-quote #desk .single .total :is(p,b,a){color:inherit}
+#kr-quote #desk .single .total .krrow{font-size:18px;margin-bottom:12px}
+#kr-quote #desk .single .total b{font-size:clamp(19px,2vw,26px);letter-spacing:-.04em}
+#kr-quote #desk .actions{gap:10px}
+#kr-quote #desk .actions :is(a,button){min-height:48px;text-align:center;justify-content:center}
+#kr-quote #desk .opening .cover{align-self:stretch;justify-content:start;gap:26px}
+#kr-quote #desk .opening .cover h1{margin:20px 0}
+#kr-quote #desk .option,#kr-quote #desk .path{transition:background-color .16s,color .16s}
+#kr-quote #desk .option[aria-pressed=true]{background:#171717;color:white}
+#kr-quote #desk .option[aria-pressed=true] p{color:#eee}
+html[data-kr-theme=dark] #kr-quote{--line:#484846;--ink:#faf9f6;--paper:#242423;--gray:#bfbfba;color-scheme:dark}
+html[data-kr-theme=dark] #kr-quote :is(#desk,.strip,.endnote,.edition,#kr-alert),html[data-kr-theme=dark] #kr-quote #desk :is(.option,.path,input,select,.outline){background:#181818;color:#faf9f6;border-color:#626260}
+html[data-kr-theme=dark] #kr-quote #desk :is(label,h1,h2,strong,b,summary,.tag,.num,.lead,.remove,.go){color:inherit}
+html[data-kr-theme=dark] #kr-quote #desk :is(p,small){color:#c6c6c2}
+html[data-kr-theme=dark] #kr-quote #desk :is(.krnav,aside,.total,.cover,.option:hover,.path:hover),html[data-kr-theme=dark] #kr-quote .strip select{background:#282827;color:#f9f9f7;border-color:#545450}
+html[data-kr-theme=dark] #kr-quote #desk :is(.cta,.option[aria-pressed=true],.outline:hover){background:#f4f2ed;color:#111}
+html[data-kr-theme=dark] #kr-quote #desk .option[aria-pressed=true] p{color:#353535}
+@media(max-width:860px){
+ #kr-quote #desk .layout:not(.single){display:flex;flex-direction:column;gap:12px;padding-bottom:12px}
+ #kr-quote #desk .layout>*{width:100%;min-width:0}
+ #kr-quote #desk .layout aside{position:sticky;top:auto;bottom:0;z-index:4;max-height:24vh;overflow:auto;padding:12px 18px;box-shadow:0 -4px 22px #0001;display:flex;flex-direction:column}
+ #kr-quote #desk #krq-subtotal:not(:empty){order:-1;padding:0;margin:0 0 8px;border:0;font-size:12px}
+ #kr-quote #desk .actions :is(a,button){width:100%}
+ #kr-quote #desk .krrow b{white-space:normal;overflow-wrap:anywhere}
+ #kr-quote #desk form{scroll-padding-bottom:26vh}
+ #kr-quote #desk :is(input,select,button){scroll-margin-block:100px 26vh}
+}
+@media print{
+ @page{margin:15mm}
+ body *{visibility:hidden}#kr-quote,#kr-quote *{visibility:visible}
+ #kr-quote{position:absolute;inset:0;width:100%;max-width:none;margin:0;padding:0}
+ #kr-quote :is(.actions,.krnav,progress,details,.strip label,.endnote,#kr-alert){display:none!important}
+ #kr-quote #desk,#kr-quote #desk *{background:white!important;color:black!important;box-shadow:none!important;overflow:visible}
+ #kr-quote #desk .single{padding:10px}#kr-quote #desk h1{font-size:30px}#kr-quote .total{break-inside:avoid}
+}
+
+#kr-quote #desk{scroll-margin-top:112px}
+#kr-quote #desk .opening .cover{padding:clamp(30px,4vw,60px);background:#141413;color:#fff;display:flex;flex-direction:column;justify-content:flex-start}
+#kr-quote #desk .opening .cover h1{font-size:clamp(60px,6.6vw,96px);letter-spacing:-.06em;line-height:.96;color:#fff}
+#kr-quote #desk .opening .cover .foot{margin-top:auto;color:#d8d6cf}
+#kr-quote #desk button.path{padding:17px 4px}
+#kr-quote #desk button.path strong{font-size:18px}
+#kr-quote #desk button.path p{line-height:1.4}
+#kr-quote #desk button.option p{max-width:65ch}
+#kr-quote #desk h1:focus{outline:none}
+@media(max-width:860px){#kr-quote #desk .opening .cover{padding:24px;gap:12px}#kr-quote #desk .opening .cover h1{margin:4px 0;font-size:clamp(40px,11vw,58px)}#kr-quote #desk .opening .cover h1 br{display:none}#kr-quote #desk .opening .cover h1 br:after{content:' '}#kr-quote #desk .opening .cover p{font-size:15px;line-height:1.45}#kr-quote #desk .opening .cover .foot{font-size:13px;padding-top:12px}#kr-quote #desk button.path{grid-template-columns:22px 1fr 19px;gap:9px}#kr-quote #desk button.path strong{font-size:17px}}
+
+html[data-kr-theme=dark] #kr-quote #desk input::placeholder{color:#b6b6b4;opacity:1}
+#kr-quote #desk .single article .krrow strong{flex:1 1 235px}
+#kr-quote #desk .single article .krrow b{font-variant-numeric:tabular-nums}
+#kr-quote #desk .single article p{max-width:70ch}
+#kr-quote #desk .single .actions{padding-top:10px}
+#kr-quote #desk .single .actions .cta{border:2px solid currentColor}
+#kr-quote #desk .single .actions .outline{font-weight:500}
+@media(max-width:860px){#kr-quote #desk .single article .krrow{gap:6px}#kr-quote #desk .single article{padding:18px 0}#kr-quote #desk .single article .krrow b{font-size:16px}#kr-quote #desk .single p{font-size:16px;line-height:1.55}#kr-quote #desk .single .total .krrow{gap:6px}#kr-quote #desk .layout aside:has(#krq-subtotal:empty){position:static}#kr-quote #desk .layout:has(.single) .actions{padding-bottom:18px}}
+
+#kr-quote #desk .kr-five{display:grid;gap:14px;grid-column:1/-1;border-block:1px solid #8886;padding:24px 0;margin:10px 0}#kr-quote #desk .kr-five>strong{font-size:21px}#kr-quote #desk .kr-five p{margin:0;line-height:1.5}#kr-quote #desk .kr-five label{margin:0;min-width:0}@media(min-width:760px){#kr-quote #desk .kr-five{grid-template-columns:repeat(2,minmax(0,1fr))}#kr-quote #desk .kr-five>:is(strong,p),#kr-quote #desk .kr-five label:has([name="Your brand"]){grid-column:1/-1}}

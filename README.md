@@ -2,17 +2,34 @@
 
 # Digipreneur Service Concierge
 
-A guided WordPress service finder with configurable questions, quote requests, email notifications and a private lead desk.
+**Version 3.0.0** · Create a guided quote on your WordPress site. Visitors can compare services, edit their brief and see an estimate before sharing contact details.
 
-[Download the ZIP](./digipreneur-service-concierge.zip?raw=true) · [View the original site](https://keronrose.com/get-a-quote/)
+[Download the WordPress ZIP](./digipreneur-service-concierge.zip?raw=true) · [See the original implementation](https://keronrose.com/get-a-quote/)
 
-**Developer preview v0.1.0** · Reusable edition adapted from KeronRose.com. Test in staging before deployment. For WordPress 6.0+ and PHP 7.4+, use Plugins → Add Plugin → Upload Plugin, select the named ZIP and activate it. Use a modern browser.
+## Install the quotation workflow
 
-![Digipreneur Service Concierge design](screenshot.jpg)
+1. Test on staging with WordPress 6.0+, PHP 8.1+ and mbstring. Back up before upgrading. Use Plugins → Add Plugin → Upload Plugin and activate the named ZIP. Use a single installation per site. Do not activate alongside the original bespoke plugin.
+2. Create a top-level page with the slug **get-a-quote** and add **[kr_concierge]** in a Shortcode block. Use HTTPS, pretty permalinks and a theme with header and footer templates. Exclude this page from caching, analytics and session recording.
+3. Open **Concierge** to review USD rates, package inclusions and scope charges. The sample catalog is for a digital consultancy. Edit the catalog in quotation.php and corresponding routes in journey.js before offering different services.
+4. Set a public business mailbox via the dpsc_contact_email filter. The default is the WordPress administration email and appears on the page. Configure outbound mail and verify delivery with a test address.
+5. Test a private request, issue a revision, and check the customer's response and the Reporting screen before publishing.
 
-Original KeronRose.com design. The public edition uses your own content and theme.
+## What changed
 
-## Start with a goal
+- Eight starting paths, editable selections, responsive layout and separate one-time and monthly amounts. TTD and JMD figures are indicative when exchange rates are available.
+- Website and social comparisons each cover the customer plus four distinct competitors. Website benchmarking requires a separate fee review. Social research supports one or two platforms.
+- Private links, 14-day quotes, revisions, acceptance, changes, decline, notes, expiry controls and reporting. Deposits on manually issued quotes are invoiced separately.
+- Use browser print to save a PDF. Server PDF generation requires the compatible WPO IPS bundled Dompdf class.
+
+## Optional integrations and privacy
+
+Payments are off by default. The adapter targets a connected live WooCommerce PayPal Payments configuration and requires DPSC_ENABLE_PAYPAL set to true. Review the adapter, merchant, event delivery and reconciliation independently before enabling live transactions. This package has no sandbox switch. The original site’s booking integration is excluded.
+
+CRM sync needs a compatible Hubwoo connection and matching sales pipeline. Reminders use WP-Cron on days 2, 7 and 12. Both require administrator enablement and visitor opt-in. Pause reminders when a conversation starts. Exchange rates use open.er-api.com. Review privacy disclosures, retention and third-party transfers before use. Private links grant access to their holders. Restrict admin access, protect backups, and remove test data. Deactivation preserves records.
+
+## Existing service finder
+
+The original shortcode and its saved routes remain available independently. Its simpler enquiry form has no checkout.
 
 Place [digipreneur_concierge] in a Shortcode block. Under Settings → Service finder, enter one route per line. For example
 
@@ -27,7 +44,7 @@ WordPress stores the name, email, prompt, response and consent with the request.
 
 ## Staging check
 
-Submit a test from a signed-out browser. Check the matching route and admin notification. Verify subscribers cannot read the record, an altered route fails and the same address is throttled. Delete the test. This edition omits automated pricing and payment.
+Submit a test from a signed-out browser. Check the matching route and admin notification. Verify subscribers cannot read the record, an altered route fails and the same address is throttled. Delete the test. 
 
 ## Credits
 

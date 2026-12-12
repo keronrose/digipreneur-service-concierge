@@ -1,12 +1,12 @@
 <?php
 /*
 Plugin Name: Digipreneur Service Concierge
-Description: A guided WordPress service finder with configurable questions, quote requests, email notifications and a private lead desk.
-Version: 0.1.0
+Description: Guided service selection, interactive estimates, private quotations, revisions and reporting.
+Version: 3.0.0
 Author: Keron Rose
 Author URI: https://keronrose.com/
 License: GPL-2.0-or-later
-Requires PHP: 7.4
+Requires PHP: 8.1
 Requires at least: 6.0
 Update URI: https://github.com/keronrose/digipreneur-service-concierge
 */
@@ -113,3 +113,14 @@ function dpsc_send() {
 }
 add_action('admin_post_dpsc_send','dpsc_send');
 add_action('admin_post_nopriv_dpsc_send','dpsc_send');
+
+// Keep existing shortcode installations independent of the quotation page.
+require_once __DIR__.'/quotation.php';
+register_activation_hook(__FILE__, 'krq_schema');
+add_action('admin_init', static function(){
+    if (current_user_can('manage_options') && !get_option('dpsc_schema_v3') && krq_schema() !== false) update_option('dpsc_schema_v3',1,false);
+});
+function dpsc_inbox(){
+    $mail=apply_filters('dpsc_contact_email',get_option('admin_email'));
+    return is_email($mail)?$mail:get_option('admin_email');
+}
